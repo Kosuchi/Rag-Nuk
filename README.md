@@ -61,7 +61,8 @@ All the art in this project is CC0, so you can use it, change it and sell it.
 
 - Card icons and card paper: Kenney, "Board Game Icons", "Game Icons Fighter
   Expansion" and "Cartography Pack" (kenney.nl).
-- Fighter models: Poly Pizza "100 Avatars R2".
+- Fighter models: [Poly Pizza "100 Avatars R2"]
+  (https://poly.pizza/bundle/100-Avatars-R2-1VwH0yHhlS).
 - Theater backdrop photo: CC0 public domain.
 
 The detailed card art list is in `assets/cards/CREDITS.txt`.
