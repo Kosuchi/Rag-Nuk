@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "godot-funplay": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "funplay-godot-mcp@0.9.2"
+      ],
+      "env": {
+        "FUNPLAY_GODOT_MCP_URL": "http://127.0.0.1:8765/",
+        "FUNPLAY_GODOT_MCP_TOKEN": "fc92a2fa7d73b57d7aab32716cdc285c357586ed3db1940c5c0b05cfa1381791"
+      }
+    }
+  }
+}

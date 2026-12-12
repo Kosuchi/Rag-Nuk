@@ -1,0 +1,31 @@
+Quantity,CardID,Deck,Name,Type,Cost,Speed,Damage,Stat,Hint,Icon
+1,jab,RagNuk,Jab,ATTACK,0,5,5-7,SPEED 5 · 5-7 DMG,quick poke,jab.png
+1,kick,RagNuk,Kick,ATTACK,0,3,9-11,SPEED 3 · 9-11 DMG,heavy boot,kick.png
+1,guard,RagNuk,Guard,GUARD,0,0,,BLOCKS 6,hold the line,guard.png
+1,dodge,RagNuk,Side Step,DODGE,0,6,,SPEED 6 · AVOID,let it whiff,dodge.png
+1,power,RagNuk,Punch +1,BOOST,0,0,,ALL ATTACKS +1,all attacks +1 dmg,power.png
+1,bat,RagNuk,Bat,WEAPON,0,0,,+2 DMG · 1-3 ROUNDS,extra punch for a while,bat.png
+1,sear,RagNuk,Sear Rush,ATTACK,30,4,12-16,SPEED 4 · 12-16 DMG,burning dash punch,sear.png
+1,spit,RagNuk,Grill Spit,ATTACK,25,2,10-14,SPEED 2 · 10-14 DMG,lobbed hot chunk,spit.png
+1,iron,RagNuk,Cast-Iron Uppercut,ATTACK,35,6,14-18,SPEED 6 · 14-18 DMG,launches the foe,iron.png
+1,salsa,RagNuk,Salsa Sling,ATTACK,20,2,9-13,SPEED 2 · 9-13 DMG,fast sauce shot,salsa.png
+1,tornado,RagNuk,Taco Tornado,ATTACK,25,4,11-15,SPEED 4 · 11-15 DMG,spinning shell charge,tornado.png
+1,guac,RagNuk,Guac Guard,HEAL,35,0,,HEALS 16,heals 16 health,guac.png
+1,splat,RagNuk,Splat Cannon,ATTACK,25,2,11-15,SPEED 2 · 11-15 DMG,heavy sauce blob,splat.png
+1,squeeze,RagNuk,Squeeze Dash,ATTACK,20,5,9-13,SPEED 5 · 9-13 DMG,bottle rocket tackle,squeeze.png
+1,quake,RagNuk,Tomato Quake,ATTACK,30,1,13-17,SPEED 1 · 13-17 DMG,ground sauce wave,quake.png
+1,bone,RagNuk,Bone Boomerang,ATTACK,25,2,10-14,SPEED 2 · 10-14 DMG,thrown bone,bone.png
+1,grease,RagNuk,Grease Slide,ATTACK,20,5,8-12,SPEED 5 · 8-12 DMG,low sliding kick,grease.png
+1,bite,RagNuk,Mega Bite,ATTACK,35,6,15-19,SPEED 6 · 15-19 DMG,chomping anti-air,bite.png
+1,butter,RagNuk,Butter Bomb,ATTACK,20,2,8-12,SPEED 2 · 8-12 DMG,slippery projectile,butter.png
+1,flip,RagNuk,Flapjack Flip,ATTACK,30,6,13-17,SPEED 6 · 13-17 DMG,flipped into the air,flip.png
+1,syrup,RagNuk,Syrup Slick,ATTACK,25,1,10-14,SPEED 1 · 10-14 DMG,sticky ground pool,syrup.png
+1,fish,RagNuk,Fish Missile,ATTACK,25,2,10-14,SPEED 2 · 10-14 DMG,icy fish torpedo,fish.png
+1,ice,RagNuk,Ice Slide,ATTACK,20,5,9-13,SPEED 5 · 9-13 DMG,belly slide,ice.png
+1,storm,RagNuk,Blizzard Stomp,ATTACK,30,1,12-16,SPEED 1 · 12-16 DMG,freezing ground slam,storm.png
+1,laser,RagNuk,Eye Laser,ATTACK,20,3,8-12,SPEED 3 · 8-12 DMG,fast beam,laser.png
+1,blink,RagNuk,Blink Rush,ATTACK,25,6,11-15,SPEED 6 · 11-15 DMG,teleport tackle,blink.png
+1,stare,RagNuk,Stare Down,ATTACK,30,5,12-16,SPEED 5 · 12-16 DMG,unblinking launch,stare.png
+1,throw,RagNuk,Hammer Throw,ATTACK,25,1,12-16,SPEED 1 · 12-16 DMG,flying hammer,throw.png
+1,verdict,RagNuk,Judge's Rush,ATTACK,25,4,13-17,SPEED 4 · 13-17 DMG,verdict dash,verdict.png
+1,slam,RagNuk,Floor Slam,ATTACK,35,1,14-18,SPEED 1 · 14-18 DMG,thread closed,slam.png

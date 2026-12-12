@@ -1,0 +1,18 @@
+Card art for RagNuk. All files here are CC0 (public domain), made by Kenney
+(www.kenney.nl), taken from the Kenney asset mirror at
+github.com/shorepine/kenney.
+
+  icons/*.png        "Board Game Icons" (128 px) and
+                     "Game Icons Fighter Expansion" (white, 2x)
+  icons/parchment    "Cartography Pack" paper texture
+
+How the game uses them:
+  game/CardArt.cs   maps a card key to an icon file
+  game/CardFace.cs  draws the card: frame, paper, medallion, text, cost gem
+  game/CardIcon.cs  draws the same picture in the reveal panel
+
+Kenney's licence (CC0 1.0 Universal, public domain dedication):
+
+  This content is free to use in personal, educational and commercial
+  projects. Credit is appreciated but not required.
+  https://creativecommons.org/publicdomain/zero/1.0/

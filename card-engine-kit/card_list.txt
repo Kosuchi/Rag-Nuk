@@ -1,0 +1,35 @@
+RagNuk card list — 30 cards
+Quantity 1 = print one copy of each card.
+
+CardID      Name                Owner       Type    Cost Speed  Damage   Stat line              Icon file
+----------------------------------------------------------------------------------------------------------------------
+jab         Jab                 all decks   ATTACK  -    5      5-7      SPEED 5 · 5-7 DMG      jab.png
+kick        Kick                all decks   ATTACK  -    3      9-11     SPEED 3 · 9-11 DMG     kick.png
+guard       Guard               all decks   GUARD   -    -      -        BLOCKS 6               guard.png
+dodge       Side Step           all decks   DODGE   -    6      -        SPEED 6 · AVOID        dodge.png
+power       Punch +1            all decks   BOOST   -    -      -        ALL ATTACKS +1         power.png
+bat         Bat                 all decks   WEAPON  -    -      -        +2 DMG · 1-3 ROUNDS    bat.png
+sear        Sear Rush           Steak       ATTACK  30   4      12-16    SPEED 4 · 12-16 DMG    sear.png
+spit        Grill Spit          Steak       ATTACK  25   2      10-14    SPEED 2 · 10-14 DMG    spit.png
+iron        Cast-Iron Uppercut  Steak       ATTACK  35   6      14-18    SPEED 6 · 14-18 DMG    iron.png
+salsa       Salsa Sling         Taco        ATTACK  20   2      9-13     SPEED 2 · 9-13 DMG     salsa.png
+tornado     Taco Tornado        Taco        ATTACK  25   4      11-15    SPEED 4 · 11-15 DMG    tornado.png
+guac        Guac Guard          Taco        HEAL    35   -      -        HEALS 16               guac.png
+splat       Splat Cannon        Ketchup     ATTACK  25   2      11-15    SPEED 2 · 11-15 DMG    splat.png
+squeeze     Squeeze Dash        Ketchup     ATTACK  20   5      9-13     SPEED 5 · 9-13 DMG     squeeze.png
+quake       Tomato Quake        Ketchup     ATTACK  30   1      13-17    SPEED 1 · 13-17 DMG    quake.png
+bone        Bone Boomerang      Drumstick   ATTACK  25   2      10-14    SPEED 2 · 10-14 DMG    bone.png
+grease      Grease Slide        Drumstick   ATTACK  20   5      8-12     SPEED 5 · 8-12 DMG     grease.png
+bite        Mega Bite           Drumstick   ATTACK  35   6      15-19    SPEED 6 · 15-19 DMG    bite.png
+butter      Butter Bomb         Pancake     ATTACK  20   2      8-12     SPEED 2 · 8-12 DMG     butter.png
+flip        Flapjack Flip       Pancake     ATTACK  30   6      13-17    SPEED 6 · 13-17 DMG    flip.png
+syrup       Syrup Slick         Pancake     ATTACK  25   1      10-14    SPEED 1 · 10-14 DMG    syrup.png
+fish        Fish Missile        Penguin     ATTACK  25   2      10-14    SPEED 2 · 10-14 DMG    fish.png
+ice         Ice Slide           Penguin     ATTACK  20   5      9-13     SPEED 5 · 9-13 DMG     ice.png
+storm       Blizzard Stomp      Penguin     ATTACK  30   1      12-16    SPEED 1 · 12-16 DMG    storm.png
+laser       Eye Laser           Eye Fighter ATTACK  20   3      8-12     SPEED 3 · 8-12 DMG     laser.png
+blink       Blink Rush          Eye Fighter ATTACK  25   6      11-15    SPEED 6 · 11-15 DMG    blink.png
+stare       Stare Down          Eye Fighter ATTACK  30   5      12-16    SPEED 5 · 12-16 DMG    stare.png
+throw       Hammer Throw        Ban Hammer  ATTACK  25   1      12-16    SPEED 1 · 12-16 DMG    throw.png
+verdict     Judge's Rush        Ban Hammer  ATTACK  25   4      13-17    SPEED 4 · 13-17 DMG    verdict.png
+slam        Floor Slam          Ban Hammer  ATTACK  35   1      14-18    SPEED 1 · 14-18 DMG    slam.png

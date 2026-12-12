@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://m4byo2yn2hpt"]
+
+[ext_resource type="Script" uid="uid://cprokplos880x" path="res://game/Duel.cs" id="1_duel"]
+
+[node name="Duel" type="Node3D" unique_id=687838613]
+script = ExtResource("1_duel")

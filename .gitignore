@@ -1,0 +1,12 @@
+# Godot cache and build output
+.godot/
+.mono/
+bin/
+obj/
+*.translation
+
+# editor and export leftovers
+export_presets.cfg
+.vs/
+.idea/
+.DS_Store
