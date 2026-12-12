@@ -63,7 +63,9 @@ All the art in this project is CC0, so you can use it, change it and sell it.
   Expansion" and "Cartography Pack" (kenney.nl).
 - Fighter models: [Poly Pizza "100 Avatars R2"]
   (https://poly.pizza/bundle/100-Avatars-R2-1VwH0yHhlS).
-- Theater backdrop photo: CC0 public domain.
+- Theater backdrop, "Opera stage, Taogong Temple1" by Huangdan2060:
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Opera_stage,_Taogong_Temple1.jpg),
+  CC0 1.0.
 
 The detailed card art list is in `assets/cards/CREDITS.txt`.
 
